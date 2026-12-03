@@ -1,0 +1,7 @@
+Ticket # NMG-0047
+	Affected user: Jane Cooper (jcooper@NMG.com)
+Issue reported: unable to access HR shared resources. Desktop policies and        mapped drives differ from teammates.
+	Root causes: Jane Cooper was hired on Monday (Dated) as an HR Payroll Specialist and was assigned in an Operation OUs (Organization Units) instead of HR-User OUs. Clearly she is incorrectly placed in operation-user OUs, she is incorrectly a member of Operations because she was hired as HR payroll specialist and I believe the access of the HR-User OUs must have been assigned. Since she was added in an incorrect OUs that gave her access denial. 
+	Fix applied: I moved Jane cooper to the correct OUs by going into the ADUC, clicked Jane Cooper and Select move changed he OUs and click okay. Then I right clicked on Jane Cooper’s account and select properties, click on member of on the tab, she was in an incorrect group. So, I selected and removed then add and search for the correct OUs which is HR-user and I clicked applied on okay. The I went to bother OUS to verify the changes have been made. I moved corrected her group membership, Verified the fix.
+	Date Resolved: 02 Dec 2026
+	Resolved by: Oluwatoyin Adigun
